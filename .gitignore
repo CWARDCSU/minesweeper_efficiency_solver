@@ -7,6 +7,18 @@
 *.code-workspace
 
 ### Rust ###
-/target/
+target/
 **/*.rs.bk
 Cargo.lock
+
+### Python ###
+__pycache__/
+*.py[cod]
+.venv/
+
+# maturin / PyO3 build outputs
+*.pyd
+*.so
+dist/
+wheels/
+*.egg-info/
