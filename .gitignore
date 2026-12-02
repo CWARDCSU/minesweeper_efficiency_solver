@@ -22,3 +22,6 @@ __pycache__/
 dist/
 wheels/
 *.egg-info/
+
+# Monte Carlo output
+*.pkl
